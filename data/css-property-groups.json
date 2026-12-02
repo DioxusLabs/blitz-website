@@ -414,7 +414,7 @@
     "name": "Scroll Behaviour",
     "entries": [
       { "name": "scroll-behavior", "status": "Yes" },
-      { "name": "overscroll-behavior", "status": "No" },
+      { "name": "overscroll-behavior", "status": "Yes" },
       { "name": "scroll-snap-type", "status": "No" },
       { "name": "scroll-snap-align", "status": "No" },
       { "name": "scroll-margin", "status": "No", "properties": ["scroll-margin", "scroll-margin-top", "scroll-margin-bottom", "scroll-margin-left", "scroll-margin-right"] },
