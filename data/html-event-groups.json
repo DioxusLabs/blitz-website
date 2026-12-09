@@ -16,7 +16,7 @@
       { "name": "mousedown", "status": "Yes" },
       { "name": "mouseup", "status": "Yes" },
       { "name": "click", "status": "Yes" },
-      { "name": "auxclick", "status": "No" },
+      { "name": "auxclick", "status": "Yes" },
       { "name": "dblclick", "status": "Yes" },
       { "name": "contextmenu", "status": "Yes" },
       { "name": "mousemove", "status": "Yes" },
