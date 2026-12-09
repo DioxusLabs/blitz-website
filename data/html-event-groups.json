@@ -3,7 +3,7 @@
     "id": "observers",
     "name": "Observers",
     "entries": [
-      { "name": "ResizeObserver", "status": "Partial", "notes": "The engine tracks element resizes and fires per-element resize events, but the ResizeObserver JS API is not yet exposed" },
+      { "name": "ResizeObserver", "status": "Yes" },
       { "name": "MutationObserver", "status": "No" },
       { "name": "IntersectionObserver", "status": "No" },
       { "name": "PerformanceObserver", "status": "No" }
