@@ -3,7 +3,7 @@
     "id": "observers",
     "name": "Observers",
     "entries": [
-      { "name": "ResizeObserver", "status": "No" },
+      { "name": "ResizeObserver", "status": "Partial", "notes": "The engine tracks element resizes and fires per-element resize events, but the ResizeObserver JS API is not yet exposed" },
       { "name": "MutationObserver", "status": "No" },
       { "name": "IntersectionObserver", "status": "No" },
       { "name": "PerformanceObserver", "status": "No" }
@@ -16,7 +16,7 @@
       { "name": "mousedown", "status": "Yes" },
       { "name": "mouseup", "status": "Yes" },
       { "name": "click", "status": "Yes" },
-      { "name": "auxclick", "status": "Yes" },
+      { "name": "auxclick", "status": "No" },
       { "name": "dblclick", "status": "Yes" },
       { "name": "contextmenu", "status": "Yes" },
       { "name": "mousemove", "status": "Yes" },
@@ -29,7 +29,7 @@
   {
     "id": "pointer",
     "name": "Pointer",
-    "notes": "The pointer event support currently only handles a single primary pointer",
+    "notes": "Multi-touch input is tracked, but document hover/focus state is still tracked for a single pointer at a time",
     "entries": [
       { "name": "pointerdown", "status": "Yes" },
       { "name": "pointerup", "status": "Yes" },
@@ -39,6 +39,8 @@
       { "name": "pointerenter", "status": "Yes" },
       { "name": "pointerleave", "status": "Yes" },
       { "name": "pointercancel", "status": "Yes" },
+      { "name": "gotpointercapture", "status": "Yes" },
+      { "name": "lostpointercapture", "status": "Yes" },
       { "name": "pointerrawupdate", "status": "No" },
     ]
   },
@@ -58,20 +60,21 @@
     "entries": [
       { "name": "wheel", "status": "Yes" },
       { "name": "scroll", "status": "Yes" },
-      { "name": "scrollend", "status": "No" },
+      { "name": "scrollend", "status": "Yes" },
     ]
   },
   {
     "id": "drap-and-drop",
     "name": "Drag & Drop",
+    "notes": "Drops of content from other applications (e.g. files dragged onto the window) are supported. Dragging elements within the page (the draggable attribute) is not supported, so the source-side events (dragstart, drag, dragend) never fire.",
     "entries": [
       { "name": "dragstart", "status": "No" },
       { "name": "dragend", "status": "No" },
       { "name": "drag", "status": "No" },
-      { "name": "drop", "status": "No" },
-      { "name": "dragover", "status": "No" },
-      { "name": "dragenter", "status": "No" },
-      { "name": "dragleave", "status": "No" },
+      { "name": "drop", "status": "Partial" },
+      { "name": "dragover", "status": "Partial" },
+      { "name": "dragenter", "status": "Partial" },
+      { "name": "dragleave", "status": "Partial" },
     ]
   },
   {
@@ -80,7 +83,7 @@
     "entries": [
       { "name": "keydown", "status": "Yes" },
       { "name": "keyup", "status": "Yes" },
-      { "name": "keypress", "status": "Yes" },
+      { "name": "keypress", "status": "No" },
     ]
   },
   {
@@ -125,7 +128,7 @@
     "id": "form",
     "name": "Form",
     "entries": [
-      { "name": "submit", "status": "Yes" },
+      { "name": "submit", "status": "Partial", "notes": "Form submission is performed, but no cancellable submit event is dispatched to script" },
       { "name": "reset", "status": "No" },
       { "name": "invalid", "status": "No" },
     ]
