@@ -83,7 +83,7 @@
     "entries": [
       { "name": "keydown", "status": "Yes" },
       { "name": "keyup", "status": "Yes" },
-      { "name": "keypress", "status": "No" },
+      { "name": "keypress", "status": "Yes" },
     ]
   },
   {
