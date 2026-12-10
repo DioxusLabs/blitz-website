@@ -134,6 +134,20 @@
     ]
   },
   {
+    "id": "animation-transition",
+    "name": "Animation & Transition",
+    "entries": [
+      { "name": "animationstart", "status": "Yes" },
+      { "name": "animationiteration", "status": "Yes" },
+      { "name": "animationend", "status": "Yes" },
+      { "name": "animationcancel", "status": "Yes" },
+      { "name": "transitionrun", "status": "Yes" },
+      { "name": "transitionstart", "status": "Yes" },
+      { "name": "transitionend", "status": "Yes" },
+      { "name": "transitioncancel", "status": "Yes" },
+    ]
+  },
+  {
     "id": "loading",
     "name": "Loading",
     "entries": [
