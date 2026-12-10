@@ -128,7 +128,7 @@
     "id": "form",
     "name": "Form",
     "entries": [
-      { "name": "submit", "status": "Partial", "notes": "Form submission is performed, but no cancellable submit event is dispatched to script" },
+      { "name": "submit", "status": "Yes" },
       { "name": "reset", "status": "No" },
       { "name": "invalid", "status": "No" },
     ]
