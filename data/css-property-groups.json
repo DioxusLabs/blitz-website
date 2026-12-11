@@ -61,8 +61,7 @@
       { "name": "clear", "status": "Yes" },
       { "name": "order", "status": "Yes" },
       { "name": "zoom", "status": "No" },
-      { "name": "all", "status": "Yes" },
-      { "name": "overflow-clip-margin", "status": "No" }
+      { "name": "all", "status": "Yes" }
     ]
   },
   {
@@ -90,6 +89,7 @@
     "name": "Clipping & Masking",
     "entries": [
       { "name": "clip-path", "status": "Yes", "properties": ["clip-path", "clip"] },
+      { "name": "overflow-clip-margin", "status": "No" },
       { "name": "mask-image", "status": "Yes" },
       { "name": "mask-position", "status": "Yes" },
       { "name": "mask-repeat", "status": "Yes" },
