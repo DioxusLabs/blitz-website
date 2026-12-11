@@ -456,8 +456,8 @@
     "name": "Multi-column Layout",
     "notes": "Basic multi-column layout is supported, but children are not fragmented across columns and column-span is not supported",
     "entries": [
-      { "name": "column-count", "status": "Yes" },
-      { "name": "column-width", "status": "Yes" },
+      { "name": "column-count", "status": "Partial" },
+      { "name": "column-width", "status": "Partial" },
       { "name": "column-fill", "status": "No" },
       { "name": "column-rule", "status": "No", "properties": ["column-rule", "column-rule-color", "column-rule-style", "column-rule-width"] },
       { "name": "column-span", "status": "No" }
