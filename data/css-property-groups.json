@@ -70,6 +70,7 @@
     "entries": [
       { "name": "opacity", "status": "Yes", "notes": "Nodes with opacity are currently clipped regardless of the overflow style" },
       { "name": "visibility", "status": "Yes" },
+      { "name": "isolation", "status": "Yes" },
       { "name": "contain",
         "values": [
           { "value": "layout", "status": "Yes" },
@@ -79,7 +80,6 @@
           { "value": "inline-size", "status": "No" }
         ]
       },
-      { "name": "isolation", "status": "Yes" },
       { "name": "content-visibility", "status": "No" },
       { "name": "contain-intrinsic-size", "status": "No", "properties": ["contain-intrinsic-size", "contain-intrinsic-width", "contain-intrinsic-height", "contain-intrinsic-inline-size", "contain-intrinsic-block-size"] }
     ]
@@ -91,14 +91,14 @@
       { "name": "clip-path", "status": "Yes", "properties": ["clip-path", "clip"] },
       { "name": "mask-image", "status": "Yes" },
       { "name": "mask-position", "status": "Yes" },
-      { "name": "mask-repeat", "status": "Yes" },
       { "name": "mask-size", "status": "Yes" },
+      { "name": "mask-repeat", "status": "Yes" },
       { "name": "mask-composite", "status": "Yes" },
+      { "name": "overflow-clip-margin", "status": "No" },
       { "name": "mask-type", "status": "Yes" },
-      { "name": "mask-mode", "status": "Yes" },
       { "name": "mask-origin", "status": "Yes" },
-      { "name": "mask-clip", "status": "Yes" },
-      { "name": "overflow-clip-margin", "status": "No" }
+      { "name": "mask-mode", "status": "Yes" },
+      { "name": "mask-clip", "status": "Yes" }
     ]
   },
   {
@@ -107,12 +107,12 @@
     "notes": "Flow relative versions of properties (e.g. max-inline-size) are also supported",
     "entries": [
       { "name": "width / height", "status": "Yes", "properties": ["width", "height", "inline-size", "block-size"] },
-      { "name": "min-width / min-height", "status": "Yes", "properties": ["min-width", "min-height", "min-inline-size", "min-block-size"] },
-      { "name": "max-width / max-height", "status": "Yes", "properties": ["max-width", "max-height", "max-inline-size", "max-block-size"] },
       { "name": "inset", "status": "Yes", "properties": ["top", "left", "bottom", "right"] },
+      { "name": "max-width / max-height", "status": "Yes", "properties": ["max-width", "max-height", "max-inline-size", "max-block-size"] },
+      { "name": "min-width / min-height", "status": "Yes", "properties": ["min-width", "min-height", "min-inline-size", "min-block-size"] },
       { "name": "gap", "status": "Yes", "properties": ["gap", "row-gap", "column-gap", "grid-gap", "grid-column-gap", "grid-row-gap"] },
-      { "name": "aspect-ratio", "status": "Yes", "properties": ["aspect-ratio"] },
       { "name": "object-fit", "status": "Yes" },
+      { "name": "aspect-ratio", "status": "Yes", "properties": ["aspect-ratio"] },
       { "name": "object-position", "status": "Yes" }
     ]
   },
@@ -121,8 +121,8 @@
     "name": "Padding, Margin & Borders",
     "notes": "Flow relative versions of properties (e.g. padding-inline-start) are also supported",
     "entries": [
-      { "name": "padding", "status": "Yes", "properties": ["padding", "padding-top", "padding-left", "padding-bottom", "padding-right"] },
       { "name": "margin", "status": "Yes", "properties": ["margin", "margin-top", "margin-left", "margin-bottom", "margin-right"] },
+      { "name": "padding", "status": "Yes", "properties": ["padding", "padding-top", "padding-left", "padding-bottom", "padding-right"] },
       { "name": "border-radius", "status": "Yes" },
       { "name": "border-color", "status": "Yes" },
       { "name": "border-width", "status": "Yes" },
@@ -135,19 +135,18 @@
     "id": "font",
     "name": "Font",
     "entries": [
+      { "name": "font-size", "status": "Yes" },
+      { "name": "font-family", "status": "Yes" },
+      { "name": "font-weight", "status": "Yes" },
+      { "name": "font-style", "status": "Yes" },
       {
         "name": "@font-face",
         "status": "Yes",
         "notes": "It is not yet possible to override the family name or other matching criteria.",
         "properties": ["src", "unicode-range"]
       },
-      { "name": "font-size", "status": "Yes" },
-      { "name": "font-family", "status": "Yes" },
-      { "name": "font-weight", "status": "Yes" },
-      { "name": "font-style", "status": "Yes" },
       { "name": "font-display", "status": "No" },
       { "name": "font-stretch", "status": "Yes" },
-      { "name": "font-feature-settings", "status": "Yes" },
       { 
         "name": "font-variant",
         "values": [
@@ -160,16 +159,17 @@
           { "value": "font-variant-emoji", "status": "No" }
         ]
       },
+      { "name": "font-feature-settings", "status": "Yes" },
       { "name": "font-variation-settings", "status": "Yes" },
       { "name": "font-optical-sizing", "status": "No" },
+      { "name": "font-size-adjust", "status": "No" },
+      { "name": "font-kerning", "status": "No" },
       {
         "name": "font-synthesis",
         "status": "No",
         "notes": "Synthetic italics are always applied when a font has no italic face; the property itself is ignored.",
         "properties": ["font-synthesis", "font-synthesis-weight", "font-synthesis-style", "font-synthesis-small-caps"]
-      },
-      { "name": "font-kerning", "status": "No" },
-      { "name": "font-size-adjust", "status": "No" }
+      }
     ]
   },
   {
@@ -190,32 +190,32 @@
       { "name": "text-align", "status": "Yes" },
       { "name": "line-height", "status": "Yes" },
       { "name": "text-decoration", "status": "Yes" },
-      { "name": "vertical-align", "status": "Yes" },
       { "name": "white-space-collapse", "status": "Yes", "properties": ["white-space-collapse", "white-space"] },
       { "name": "text-wrap-mode", "status": "Yes", "properties": ["text-wrap-mode", "text-wrap", "white-space"] },
+      { "name": "vertical-align", "status": "Yes" },
       { "name": "text-transform", "status": "Yes" },
       { "name": "letter-spacing", "status": "Yes" },
       { "name": "text-overflow", "status": "InProgress", "issues": ["DioxusLabs/blitz#893"] },
       { "name": "word-break", "status": "Yes" },
-      { "name": "line-clamp", "status": "No", "properties": ["line-clamp", "webkit-line-clamp"] },
       { "name": "overflow-wrap / word-wrap", "status": "Yes", "properties": ["overflow-wrap", "word-wrap"] },
+      { "name": "line-clamp", "status": "No", "properties": ["line-clamp", "webkit-line-clamp"] },
       { "name": "text-indent", "status": "Yes" },
       { "name": "text-wrap-style", "status": "No", "properties": ["text-wrap-style", "text-wrap"] },
       { "name": "text-decoration-line", "status": "Yes" },
       { "name": "text-underline-offset", "status": "Yes" },
       { "name": "hyphens", "status": "No" },
       { "name": "text-decoration-color", "status": "Yes" },
-      { "name": "text-decoration-style", "status": "Yes" },
-      { "name": "text-decoration-thickness", "status": "Yes" },
-      { "name": "tab-size", "status": "No" },
       { "name": "word-spacing", "status": "Yes" },
       { "name": "webkit-text-fill-color", "status": "No" },
+      { "name": "text-decoration-thickness", "status": "Yes" },
+      { "name": "text-decoration-style", "status": "Yes" },
+      { "name": "tab-size", "status": "No" },
       { "name": "text-decoration-skip-ink", "status": "No" },
-      { "name": "quotes", "status": "No" },
+      { "name": "box-decoration-break", "status": "No" },
       { "name": "text-underline-position", "status": "Yes" },
+      { "name": "quotes", "status": "No" },
       { "name": "line-break", "status": "Yes" },
       { "name": "webkit-text-stroke", "status": "No", "properties": ["webkit-text-stroke", "webkit-text-stroke-width", "webkit-text-stroke-color"] },
-      { "name": "box-decoration-break", "status": "No" },
       { "name": "text-align-last", "status": "Yes" },
       { "name": "paint-order", "status": "No" },
       { "name": "text-justify", "status": "No" },
@@ -232,14 +232,14 @@
       { "name" : "background-size", "status": "Yes" },
       { "name" : "background-repeat", "status": "Yes" },
       { "name" : "background-clip", "status": "Yes" },
-      { "name" : "background-origin", "status": "Yes" },
       { "name" : "background-attachment",
         "values": [
           { "value": "scroll", "status": "Yes" },
           { "value": "fixed", "status": "Yes" },
           { "value": "local", "status": "No" }
         ]
-      }
+      },
+      { "name" : "background-origin", "status": "Yes" }
     ]
   },
   {
@@ -284,8 +284,8 @@
     "id": "box-alignment",
     "name": "Box Alignment",
     "entries": [
-      { "name": "{align,justify}-content", "status": "Yes", "properties": ["align-content", "justify-content"] },
       { "name": "{align,justify}-items", "status": "Yes", "properties": ["align-items", "justify-items"] },
+      { "name": "{align,justify}-content", "status": "Yes", "properties": ["align-content", "justify-content"] },
       { "name": "{align,justify}-self", "status": "Yes", "properties": ["align-self", "justify-self"] }
     ]
   },
@@ -295,9 +295,9 @@
     "entries": [
           { "name": "transform", "status": "Yes", "properties": ["transform"] },
           { "name": "transform-origin", "status": "Yes", "properties": ["transform-origin"] },
+          { "name": "translate", "status": "Yes", "properties": ["translate"] },
           { "name": "scale", "status": "Yes", "properties": ["scale"] },
           { "name": "rotate", "status": "Yes", "properties": ["rotate"] },
-          { "name": "translate", "status": "Yes", "properties": ["translate"] },
           { "name": "transform-box", "status": "No", "properties": ["transform-box"] }
         ]
   },
@@ -308,10 +308,10 @@
     "entries": [
           { "name": "transform", "status": "No", "properties": ["transform"] },
           { "name": "transform-origin", "status": "No", "properties": ["transform-origin"] },
+          { "name": "backface-visibility", "status": "No", "properties": ["backface-visibility"] },
+          { "name": "translate", "status": "No", "properties": ["translate"] },
           { "name": "scale", "status": "No", "properties": ["scale"] },
           { "name": "rotate", "status": "No", "properties": ["rotate"] },
-          { "name": "translate", "status": "No", "properties": ["translate"] },
-          { "name": "backface-visibility", "status": "No", "properties": ["backface-visibility"] },
           { "name": "transform-style", "status": "No", "properties": ["transform-style"] },
           { "name": "perspective", "status": "No", "properties": ["perspective"] },
           { "name": "transform-box", "status": "No", "properties": ["transform-box"] },
@@ -344,8 +344,8 @@
     "name": "Lists",
     "entries": [
       { "name": "list-style-type", "status": "Yes" },
-      { "name": "list-style-position", "status": "Yes" },
       { "name": "counter-increment", "status": "No" },
+      { "name": "list-style-position", "status": "Yes" },
       { "name": "counter-reset", "status": "No" },
       { "name": "list-style-image", "status": "No" }
     ]
@@ -367,15 +367,15 @@
     "notes": "Rendering SVGs (including inline SVGs) is supported, but styling SVGs is not yet supported.",
     "entries": [
       { "name": "fill", "status": "No" },
-      { "name": "stroke", "status": "No" },
       { "name": "stroke-width", "status": "No" },
+      { "name": "stroke", "status": "No" },
       { "name": "stroke-dashoffset", "status": "No" },
       { "name": "stroke-dasharray", "status": "No" },
-      { "name": "fill-opacity", "status": "No" },
       { "name": "stroke-linecap", "status": "No" },
+      { "name": "fill-opacity", "status": "No" },
       { "name": "stroke-miterlimit", "status": "No" },
-      { "name": "stroke-opacity", "status": "No" },
       { "name": "stroke-linejoin", "status": "No" },
+      { "name": "stroke-opacity", "status": "No" },
       { "name": "fill-rule", "status": "No" }
     ]
   },
@@ -413,12 +413,12 @@
     "id": "scroll-behaviour",
     "name": "Scroll Behaviour",
     "entries": [
-      { "name": "scroll-behavior", "status": "Yes" },
       { "name": "overscroll-behavior", "status": "Yes" },
+      { "name": "scroll-behavior", "status": "Yes" },
       { "name": "scroll-snap-type", "status": "No" },
       { "name": "scroll-snap-align", "status": "No" },
-      { "name": "scroll-margin", "status": "No", "properties": ["scroll-margin", "scroll-margin-top", "scroll-margin-bottom", "scroll-margin-left", "scroll-margin-right"] },
       { "name": "scroll-padding", "status": "No" },
+      { "name": "scroll-margin", "status": "No", "properties": ["scroll-margin", "scroll-margin-top", "scroll-margin-bottom", "scroll-margin-left", "scroll-margin-right"] },
       { "name": "scroll-snap-stop", "status": "No" },
       { "name": "scroll-boundary-behavior", "status": "No" },
       { "name": "scroll-boundary-behavior-y", "status": "No" }
@@ -433,8 +433,8 @@
       { "name": "will-change", "status": "No" },
       { "name": "text-rendering", "status": "No" },
       { "name": "color-scheme", "status": "No" },
-      { "name": "text-size-adjust", "status": "No" },
       { "name": "forced-color-adjust", "status": "No" },
+      { "name": "text-size-adjust", "status": "No" },
       { "name": "overflow-anchor", "status": "No" },
       { "name": "image-rendering", "status": "Yes" }
     ]
@@ -445,8 +445,8 @@
     "entries": [
       { "name": "resize", "status": "No" },
       { "name": "container-type", "status": "No" },
-      { "name": "speak", "status": "No" },
       { "name": "container", "status": "No" },
+      { "name": "speak", "status": "No" },
       { "name": "field-sizing", "status": "No" }
     ]
   },
@@ -468,11 +468,11 @@
     "name": "Anchor Positioning",
     "entries": [
       { "name": "anchor-name", "status": "No" },
+      { "name": "anchor-scope", "status": "No" },
       { "name": "position-anchor", "status": "No" },
       { "name": "position-area", "status": "No" },
-      { "name": "position-try", "status": "No", "properties": ["position-try-fallbacks", "position-try-order", "position-try"] },
       { "name": "position-visibility", "status": "No" },
-      { "name": "anchor-scope", "status": "No" }
+      { "name": "position-try", "status": "No", "properties": ["position-try-fallbacks", "position-try-order", "position-try"] }
     ]
   },
   {
@@ -480,8 +480,8 @@
     "name": "@page",
     "entries": [
       { "name": "size", "status": "No" },
-      { "name": "break-inside", "status": "No" },
       { "name": "page-break-inside", "status": "No", "properties": ["page-break-inside"] },
+      { "name": "break-inside", "status": "No" },
       { "name": "break-after", "status": "No" },
       { "name": "break-before", "status": "No" }
     ]
