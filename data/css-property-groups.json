@@ -455,8 +455,8 @@
     "id": "multi-column",
     "name": "Multi-column Layout",
     "entries": [
-      { "name": "column-count", "status": "No" },
-      { "name": "column-width", "status": "No" },
+      { "name": "column-count", "status": "Yes", "notes": "Basic multi-column layout is supported, but children are not fragmented across columns and column-span is not supported" },
+      { "name": "column-width", "status": "Yes", "notes": "Basic multi-column layout is supported, but children are not fragmented across columns and column-span is not supported" },
       { "name": "column-fill", "status": "No" },
       { "name": "column-rule", "status": "No", "properties": ["column-rule", "column-rule-color", "column-rule-style", "column-rule-width"] },
       { "name": "column-span", "status": "No" }
