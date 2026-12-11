@@ -61,8 +61,7 @@
       { "name": "clear", "status": "Yes" },
       { "name": "order", "status": "Yes" },
       { "name": "zoom", "status": "No" },
-      { "name": "all", "status": "Yes" },
-      { "name": "overflow-clip-margin", "status": "No" }
+      { "name": "all", "status": "Yes" }
     ]
   },
   {
@@ -98,7 +97,8 @@
       { "name": "mask-type", "status": "Yes" },
       { "name": "mask-mode", "status": "Yes" },
       { "name": "mask-origin", "status": "Yes" },
-      { "name": "mask-clip", "status": "Yes" }
+      { "name": "mask-clip", "status": "Yes" },
+      { "name": "overflow-clip-margin", "status": "No" }
     ]
   },
   {
