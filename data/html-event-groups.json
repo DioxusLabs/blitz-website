@@ -175,7 +175,7 @@
     "id": "global",
     "name": "Window / Global",
     "entries": [
-      { "name": "resize", "status": "No" },
+      { "name": "resize", "status": "Yes" },
     ]
   }
 ]
