@@ -61,6 +61,8 @@
       { "name": "wheel", "status": "Yes" },
       { "name": "scroll", "status": "Yes" },
       { "name": "scrollend", "status": "Yes" },
+      { "name": "scrollsnapchange", "status": "No" },
+      { "name": "scrollsnapchanging", "status": "No" },
     ]
   },
   {
@@ -134,6 +136,17 @@
       { "name": "reset", "status": "No" },
       { "name": "invalid", "status": "No" },
       { "name": "formdata", "status": "No" },
+    ]
+  },
+  {
+    "id": "interactive-html",
+    "name": "Interactive HTML",
+    "entries": [
+      { "name": "toggle", "status": "No" },
+      { "name": "beforetoggle", "status": "No" },
+      { "name": "cancel", "status": "No" },
+      { "name": "close", "status": "No" },
+      { "name": "command", "status": "No" },
     ]
   },
   {
