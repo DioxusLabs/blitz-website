@@ -94,6 +94,7 @@
       { "name": "input", "status": "Yes" },
       { "name": "beforeinput", "status": "Yes" },
       { "name": "select", "status": "Yes" },
+      { "name": "selectstart", "status": "No" },
       { "name": "selectionchange", "status": "No" }
     ]
   },
