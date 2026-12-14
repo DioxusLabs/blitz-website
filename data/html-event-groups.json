@@ -92,8 +92,9 @@
     "entries": [
       { "name": "change", "status": "Yes" },
       { "name": "input", "status": "Yes" },
-      { "name": "beforeinput", "status": "No" },
-      { "name": "select", "status": "No" }
+      { "name": "beforeinput", "status": "Yes" },
+      { "name": "select", "status": "Yes" },
+      { "name": "selectionchange", "status": "No" }
     ]
   },
   {
