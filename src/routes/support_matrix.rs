@@ -143,7 +143,12 @@ pub fn EventSupportPage() -> Element {
                     section_key: group.id.clone(),
                     heading: group.name,
                     description: group.notes,
-                    SupportTable { entries: group.entries, use_column: false, name_column: "Event / API" }
+                    SupportTable {
+                        entries: group.entries,
+                        use_column: false,
+                        name_column: "Event / API",
+                        description_column: true,
+                    }
                 }
             }
         }
@@ -191,6 +196,8 @@ pub struct PropGroup {
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct PropEntry {
     pub name: String,
+    #[serde(default)]
+    pub description: Option<String>,
     pub status: Option<PropStatus>,
     #[serde(default)]
     pub issues: Vec<String>,
@@ -245,6 +252,7 @@ pub fn SupportTable(
     entries: Vec<PropEntry>,
     use_column: bool,
     #[props(default = "Property")] name_column: &'static str,
+    #[props(default)] description_column: bool,
 ) -> Element {
     rsx! {
         table {
@@ -255,13 +263,20 @@ pub fn SupportTable(
                     if use_column {
                         th { style: "color: #666;text-align: right;width: 60px", "% use" }
                     }
-                    th { style: "color: #666", class: "use-case-column", {name_column} }
-                    th { style: "color: #666", "Status" }
+                    th {
+                        style: if description_column { "color: #666;width: 26%" } else { "color: #666" },
+                        class: if !description_column { "use-case-column" },
+                        {name_column}
+                    }
+                    if description_column {
+                        th { style: "color: #666", "Description" }
+                    }
+                    th { style: if description_column { "color: #666;width: 22%" } else { "color: #666" }, "Status" }
                 }
             }
             tbody { style: "background: transparent",
                 for entry in entries {
-                    SupportTableRow { entry, use_column }
+                    SupportTableRow { entry, use_column, description_column }
                 }
             }
         }
@@ -269,7 +284,7 @@ pub fn SupportTable(
 }
 
 #[component]
-fn SupportTableRow(entry: PropEntry, use_column: bool) -> Element {
+fn SupportTableRow(entry: PropEntry, use_column: bool, description_column: bool) -> Element {
     rsx! {
         tr { class: if entry.values.is_none() { entry.status.map(|status| status.class()).unwrap_or("") } else { "css-prop--split-by-value" },
             if use_column {
@@ -277,8 +292,15 @@ fn SupportTableRow(entry: PropEntry, use_column: bool) -> Element {
                     {format!("{:.0}%", entry.percentage * 100.0)}
                 }
             }
-            td { style: "vertical-align: top;font-weight: bold;", {entry.name.clone()} }
             td {
+                style: if description_column { "vertical-align: top;font-weight: bold;overflow-wrap: anywhere;" } else { "vertical-align: top;font-weight: bold;" },
+                {entry.name.clone()}
+            }
+            if description_column {
+                td { style: "vertical-align: top;", {entry.description.unwrap_or_default()} }
+            }
+            td {
+                style: if description_column { "vertical-align: top;" },
                 if let Some(status) = entry.status {
                     {status.icon()}
                 }

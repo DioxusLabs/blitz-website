@@ -3,27 +3,27 @@
     "id": "observers",
     "name": "Observer APIs",
     "entries": [
-      { "name": "ResizeObserver", "status": "Yes" },
-      { "name": "MutationObserver", "status": "No" },
-      { "name": "IntersectionObserver", "status": "No" },
-      { "name": "PerformanceObserver", "status": "No" }
+      { "name": "ResizeObserver", "status": "Yes", "description": "Reports changes to an element’s size." },
+      { "name": "MutationObserver", "status": "No", "description": "Reports changes to the DOM tree, attributes, or text." },
+      { "name": "IntersectionObserver", "status": "No", "description": "Reports when a target crosses intersection thresholds relative to a root or viewport." },
+      { "name": "PerformanceObserver", "status": "No", "description": "Reports new performance timeline entries." }
     ]
   },
   {
     "id": "mouse",
     "name": "Mouse",
     "entries": [
-      { "name": "mousedown", "status": "Yes" },
-      { "name": "mouseup", "status": "Yes" },
-      { "name": "click", "status": "Yes" },
-      { "name": "auxclick", "status": "Yes" },
-      { "name": "dblclick", "status": "Yes" },
-      { "name": "contextmenu", "status": "Yes" },
-      { "name": "mousemove", "status": "Yes" },
-      { "name": "mouseenter", "status": "Yes" },
-      { "name": "mouseleave", "status": "Yes" },
-      { "name": "mouseover", "status": "Yes" },
-      { "name": "mouseout", "status": "Yes" }
+      { "name": "mousedown", "status": "Yes", "description": "When a mouse button is pressed over an element." },
+      { "name": "mouseup", "status": "Yes", "description": "When a mouse button is released over an element." },
+      { "name": "click", "status": "Yes", "description": "When an element is activated by a primary click, tap, or equivalent action." },
+      { "name": "auxclick", "status": "Yes", "description": "When a non-primary pointing-device button clicks an element." },
+      { "name": "dblclick", "status": "Yes", "description": "When an element is clicked twice in quick succession." },
+      { "name": "contextmenu", "status": "Yes", "description": "When the user requests a context menu." },
+      { "name": "mousemove", "status": "Yes", "description": "When the mouse moves over an element." },
+      { "name": "mouseenter", "status": "Yes", "description": "When the mouse enters an element or one of its descendants; does not bubble." },
+      { "name": "mouseleave", "status": "Yes", "description": "When the mouse leaves an element and its descendants; does not bubble." },
+      { "name": "mouseover", "status": "Yes", "description": "When the mouse enters a new hit-tested element; bubbles." },
+      { "name": "mouseout", "status": "Yes", "description": "When the mouse leaves the previously hit-tested element; bubbles." }
     ]
   },
   {
@@ -31,38 +31,38 @@
     "name": "Pointer",
     "notes": "Multi-touch input is tracked, but document hover/focus state is still tracked for a single pointer at a time",
     "entries": [
-      { "name": "pointerdown", "status": "Yes" },
-      { "name": "pointerup", "status": "Yes" },
-      { "name": "pointermove", "status": "Yes" },
-      { "name": "pointerover", "status": "Yes" },
-      { "name": "pointerout", "status": "Yes" },
-      { "name": "pointerenter", "status": "Yes" },
-      { "name": "pointerleave", "status": "Yes" },
-      { "name": "pointercancel", "status": "Yes" },
-      { "name": "gotpointercapture", "status": "Yes" },
-      { "name": "lostpointercapture", "status": "Yes" },
-      { "name": "pointerrawupdate", "status": "No" },
+      { "name": "pointerdown", "status": "Yes", "description": "When a pointer becomes active, such as on a press or touch." },
+      { "name": "pointerup", "status": "Yes", "description": "When a pointer is no longer active, such as on release." },
+      { "name": "pointermove", "status": "Yes", "description": "When a pointer changes position or other properties." },
+      { "name": "pointerover", "status": "Yes", "description": "When a pointer enters an element’s hit-test boundary; bubbles." },
+      { "name": "pointerout", "status": "Yes", "description": "When a pointer leaves an element’s hit-test boundary or stops hovering; bubbles." },
+      { "name": "pointerenter", "status": "Yes", "description": "When a pointer enters an element or one of its descendants; does not bubble." },
+      { "name": "pointerleave", "status": "Yes", "description": "When a pointer leaves an element and its descendants; does not bubble." },
+      { "name": "pointercancel", "status": "Yes", "description": "When the browser determines that further events from a pointer are unlikely." },
+      { "name": "gotpointercapture", "status": "Yes", "description": "When an element starts receiving captured events for a pointer." },
+      { "name": "lostpointercapture", "status": "Yes", "description": "When an element stops receiving captured events for a pointer." },
+      { "name": "pointerrawupdate", "status": "No", "description": "A high-frequency update when pointer coordinates or other properties change." },
     ]
   },
   {
     "id": "touch",
     "name": "Touch",
     "entries": [
-      { "name": "touchstart", "status": "Yes" },
-      { "name": "touchend", "status": "Yes" },
-      { "name": "touchmove", "status": "Yes" },
-      { "name": "touchcancel", "status": "Yes" },
+      { "name": "touchstart", "status": "Yes", "description": "When one or more touch points are placed on the surface." },
+      { "name": "touchend", "status": "Yes", "description": "When one or more touch points are lifted from the surface." },
+      { "name": "touchmove", "status": "Yes", "description": "When one or more active touch points move." },
+      { "name": "touchcancel", "status": "Yes", "description": "When the browser interrupts one or more active touch points." },
     ]
   },
   {
     "id": "scroll-wheel",
     "name": "Scroll / Wheel",
     "entries": [
-      { "name": "wheel", "status": "Yes" },
-      { "name": "scroll", "status": "Yes" },
-      { "name": "scrollend", "status": "Yes" },
-      { "name": "scrollsnapchange", "status": "No" },
-      { "name": "scrollsnapchanging", "status": "No" },
+      { "name": "wheel", "status": "Yes", "description": "When the user operates a mouse wheel or equivalent input device." },
+      { "name": "scroll", "status": "Yes", "description": "When an element or viewport scrolls." },
+      { "name": "scrollend", "status": "Yes", "description": "When scrolling and the associated user gesture have finished." },
+      { "name": "scrollsnapchange", "status": "No", "description": "When a scroll container settles on a new snap target." },
+      { "name": "scrollsnapchanging", "status": "No", "description": "When the pending scroll snap target changes during scrolling." },
     ]
   },
   {
@@ -70,127 +70,127 @@
     "name": "Drag & Drop",
     "notes": "Drops of content from other applications (e.g. files dragged onto the window) are supported. Dragging elements within the page (the draggable attribute) is not supported, so the source-side events (dragstart, drag, dragend) never fire.",
     "entries": [
-      { "name": "dragstart", "status": "No" },
-      { "name": "dragend", "status": "No" },
-      { "name": "drag", "status": "No" },
-      { "name": "drop", "status": "Partial" },
-      { "name": "dragover", "status": "Partial" },
-      { "name": "dragenter", "status": "Partial" },
-      { "name": "dragleave", "status": "Partial" },
+      { "name": "dragstart", "status": "No", "description": "When the user starts dragging an element or selection." },
+      { "name": "dragend", "status": "No", "description": "When a drag operation ends, whether or not a drop succeeds." },
+      { "name": "drag", "status": "No", "description": "Fires repeatedly on the item being dragged." },
+      { "name": "drop", "status": "Partial", "description": "When the user drops the dragged data on a valid target." },
+      { "name": "dragover", "status": "Partial", "description": "Fires repeatedly while dragged data is over a potential drop target." },
+      { "name": "dragenter", "status": "Partial", "description": "When dragged data enters a potential drop target." },
+      { "name": "dragleave", "status": "Partial", "description": "When dragged data leaves a potential drop target." },
     ]
   },
   {
     "id": "keyboard",
     "name": "Keyboard",
     "entries": [
-      { "name": "keydown", "status": "Yes" },
-      { "name": "keyup", "status": "Yes" },
-      { "name": "keypress", "status": "Yes" },
+      { "name": "keydown", "status": "Yes", "description": "When a key is pressed." },
+      { "name": "keyup", "status": "Yes", "description": "When a key is released." },
+      { "name": "keypress", "status": "Yes", "description": "Legacy event fired when a key that produces a character is pressed." },
     ]
   },
   {
     "id": "change-input",
     "name": "Change, Input & Selection",
     "entries": [
-      { "name": "change", "status": "Yes" },
-      { "name": "input", "status": "Yes" },
-      { "name": "beforeinput", "status": "Yes" },
-      { "name": "select", "status": "Yes" },
-      { "name": "selectstart", "status": "No" },
-      { "name": "selectionchange", "status": "No" }
+      { "name": "change", "status": "Yes", "description": "When the user commits a change to a form control’s value." },
+      { "name": "input", "status": "Yes", "description": "After a user edit changes the value or content of an editable element." },
+      { "name": "beforeinput", "status": "Yes", "description": "Before a user edit changes the value or content of an editable element." },
+      { "name": "select", "status": "Yes", "description": "When text is selected in a text input or textarea." },
+      { "name": "selectstart", "status": "No", "description": "Before a user starts a new selection from an empty or collapsed selection." },
+      { "name": "selectionchange", "status": "No", "description": "When the document or a text control’s selection changes." }
     ]
   },
   {
     "id": "focus",
     "name": "Focus",
     "entries": [
-      { "name": "focus", "status": "Yes" },
-      { "name": "blur", "status": "Yes" },
-      { "name": "focusin", "status": "Yes" },
-      { "name": "focusout", "status": "Yes" },
+      { "name": "focus", "status": "Yes", "description": "When an element receives focus; does not bubble." },
+      { "name": "blur", "status": "Yes", "description": "When an element loses focus; does not bubble." },
+      { "name": "focusin", "status": "Yes", "description": "When an element receives focus; bubbles." },
+      { "name": "focusout", "status": "Yes", "description": "When an element loses focus; bubbles." },
     ]
   },
   {
     "id": "composition",
     "name": "Composition",
     "entries": [
-      { "name": "compositionstart", "status": "No" },
-      { "name": "compositionend", "status": "No" },
-      { "name": "compositionupdate", "status": "No" },
+      { "name": "compositionstart", "status": "No", "description": "When an input method starts a text composition session." },
+      { "name": "compositionend", "status": "No", "description": "When an input method completes or cancels text composition." },
+      { "name": "compositionupdate", "status": "No", "description": "When the text being composed by an input method changes." },
     ]
   },
   {
     "id": "clipboard",
     "name": "Clipboard",
     "entries": [
-      { "name": "cut", "status": "Yes" },
-      { "name": "copy", "status": "Yes" },
-      { "name": "paste", "status": "Yes" },
+      { "name": "cut", "status": "Yes", "description": "When the user invokes cut to move the selection to the clipboard." },
+      { "name": "copy", "status": "Yes", "description": "When the user invokes copy to put the selection on the clipboard." },
+      { "name": "paste", "status": "Yes", "description": "When the user invokes paste to insert clipboard content." },
     ]
   },
   {
     "id": "form",
     "name": "Form",
     "entries": [
-      { "name": "submit", "status": "Yes" },
-      { "name": "reset", "status": "No" },
-      { "name": "invalid", "status": "No" },
-      { "name": "formdata", "status": "No" },
+      { "name": "submit", "status": "Yes", "description": "When a form is submitted by the user or through requestSubmit()." },
+      { "name": "reset", "status": "No", "description": "When a form is reset to its initial values." },
+      { "name": "invalid", "status": "No", "description": "When a form control fails constraint validation." },
+      { "name": "formdata", "status": "No", "description": "After the form’s data entries are built, before they are used." },
     ]
   },
   {
     "id": "interactive-html",
     "name": "Interactive HTML",
     "entries": [
-      { "name": "toggle", "status": "No" },
-      { "name": "beforetoggle", "status": "No" },
-      { "name": "cancel", "status": "No" },
-      { "name": "close", "status": "No" },
-      { "name": "command", "status": "No" },
+      { "name": "toggle", "status": "No", "description": "After a details element, popover, or dialog opens or closes." },
+      { "name": "beforetoggle", "status": "No", "description": "Before an element such as a popover or dialog opens or closes." },
+      { "name": "cancel", "status": "No", "description": "On a close request for a dialog or when a file picker is dismissed without a new selection." },
+      { "name": "close", "status": "No", "description": "When a dialog has closed." },
+      { "name": "command", "status": "No", "description": "When an invoker button sends a command to its target element." },
     ]
   },
   {
     "id": "animation-transition",
     "name": "Animation & Transition",
     "entries": [
-      { "name": "animationstart", "status": "Yes" },
-      { "name": "animationiteration", "status": "Yes" },
-      { "name": "animationend", "status": "Yes" },
-      { "name": "animationcancel", "status": "Yes" },
-      { "name": "transitionrun", "status": "Yes" },
-      { "name": "transitionstart", "status": "Yes" },
-      { "name": "transitionend", "status": "Yes" },
-      { "name": "transitioncancel", "status": "Yes" },
+      { "name": "animationstart", "status": "Yes", "description": "When a CSS animation starts, after any delay." },
+      { "name": "animationiteration", "status": "Yes", "description": "When one iteration of a repeating CSS animation finishes and another begins." },
+      { "name": "animationend", "status": "Yes", "description": "When a CSS animation completes." },
+      { "name": "animationcancel", "status": "Yes", "description": "When a CSS animation stops without completing." },
+      { "name": "transitionrun", "status": "Yes", "description": "When a CSS transition is created, before any delay elapses." },
+      { "name": "transitionstart", "status": "Yes", "description": "When a CSS transition starts, after any delay." },
+      { "name": "transitionend", "status": "Yes", "description": "When a CSS transition completes." },
+      { "name": "transitioncancel", "status": "Yes", "description": "When a CSS transition stops without completing." },
     ]
   },
   {
     "id": "loading",
     "name": "Resource Loading",
     "entries": [
-      { "name": "load", "status": "No" },
-      { "name": "error", "status": "No" },
-      { "name": "abort", "status": "No" },
+      { "name": "load", "status": "No", "description": "When an element’s resource finishes loading successfully." },
+      { "name": "error", "status": "No", "description": "When a resource fails to load or cannot be used." },
+      { "name": "abort", "status": "No", "description": "When a resource load is stopped before it finishes." },
     ]
   },
   {
     "id": "document-page-lifecycle",
     "name": "Document / Page Lifecycle",
     "entries": [
-      { "name": "DOMContentLoaded", "status": "No" },
-      { "name": "load", "status": "No", "notes": "Target: Window" },
-      { "name": "unload", "status": "No" },
-      { "name": "beforeunload", "status": "No" },
-      { "name": "pageshow", "status": "No" },
-      { "name": "pagehide", "status": "No" },
-      { "name": "visibilitychange", "status": "No" },
-      { "name": "readystatechange", "status": "No" },
+      { "name": "DOMContentLoaded", "status": "No", "description": "When HTML parsing and any deferred scripts have finished." },
+      { "name": "load", "status": "No", "notes": "Target: Window", "description": "When the page and its load-blocking resources finish loading." },
+      { "name": "unload", "status": "No", "description": "When the document is being unloaded." },
+      { "name": "beforeunload", "status": "No", "description": "Before the document unloads, when navigation can still be canceled." },
+      { "name": "pageshow", "status": "No", "description": "When a page is shown on initial load or after a history traversal." },
+      { "name": "pagehide", "status": "No", "description": "When navigating away from a page, including when it enters the back/forward cache." },
+      { "name": "visibilitychange", "status": "No", "description": "When the document becomes visible or hidden." },
+      { "name": "readystatechange", "status": "No", "description": "When the document’s readyState changes." },
     ]
   },
   {
     "id": "global",
     "name": "Window / Global",
     "entries": [
-      { "name": "resize", "status": "Yes" },
+      { "name": "resize", "status": "Yes", "description": "When the window’s viewport changes size." },
     ]
   }
 ]
