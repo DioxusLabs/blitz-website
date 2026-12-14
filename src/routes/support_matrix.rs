@@ -143,7 +143,7 @@ pub fn EventSupportPage() -> Element {
                     section_key: group.id.clone(),
                     heading: group.name,
                     description: group.notes,
-                    SupportTable { entries: group.entries, use_column: false }
+                    SupportTable { entries: group.entries, use_column: false, name_column: "Event / API" }
                 }
             }
         }
@@ -241,7 +241,11 @@ pub struct PropValue {
 }
 
 #[component]
-pub fn SupportTable(entries: Vec<PropEntry>, use_column: bool) -> Element {
+pub fn SupportTable(
+    entries: Vec<PropEntry>,
+    use_column: bool,
+    #[props(default = "Property")] name_column: &'static str,
+) -> Element {
     rsx! {
         table {
             class: "full-width fixed-layout",
@@ -251,7 +255,7 @@ pub fn SupportTable(entries: Vec<PropEntry>, use_column: bool) -> Element {
                     if use_column {
                         th { style: "color: #666;text-align: right;width: 60px", "% use" }
                     }
-                    th { style: "color: #666", class: "use-case-column", "Property" }
+                    th { style: "color: #666", class: "use-case-column", {name_column} }
                     th { style: "color: #666", "Status" }
                 }
             }
