@@ -1,7 +1,7 @@
 [
   {
     "id": "observers",
-    "name": "Observers",
+    "name": "Observer APIs",
     "entries": [
       { "name": "ResizeObserver", "status": "Yes" },
       { "name": "MutationObserver", "status": "No" },
@@ -150,12 +150,25 @@
   },
   {
     "id": "loading",
-    "name": "Loading",
+    "name": "Resource Loading",
     "entries": [
       { "name": "load", "status": "No" },
-      { "name": "unload", "status": "No" },
       { "name": "error", "status": "No" },
       { "name": "abort", "status": "No" },
+    ]
+  },
+  {
+    "id": "document-page-lifecycle",
+    "name": "Document / Page Lifecycle",
+    "entries": [
+      { "name": "DOMContentLoaded", "status": "No" },
+      { "name": "load", "status": "No", "notes": "Target: Window" },
+      { "name": "unload", "status": "No" },
+      { "name": "beforeunload", "status": "No" },
+      { "name": "pageshow", "status": "No" },
+      { "name": "pagehide", "status": "No" },
+      { "name": "visibilitychange", "status": "No" },
+      { "name": "readystatechange", "status": "No" },
     ]
   },
   {
@@ -163,8 +176,6 @@
     "name": "Window / Global",
     "entries": [
       { "name": "resize", "status": "No" },
-      { "name": "load", "status": "No" },
-      { "name": "DOMContentLoaded", "status": "No" },
     ]
   }
 ]

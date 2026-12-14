@@ -143,7 +143,7 @@ pub fn EventSupportPage() -> Element {
                     section_key: group.id.clone(),
                     heading: group.name,
                     description: group.notes,
-                    SupportTable { entries: group.entries, use_column: false }
+                    SupportTable { entries: group.entries, use_column: false, name_column: "Event / API" }
                 }
             }
         }
@@ -241,7 +241,11 @@ pub struct PropValue {
 }
 
 #[component]
-pub fn SupportTable(entries: Vec<PropEntry>, use_column: bool) -> Element {
+pub fn SupportTable(
+    entries: Vec<PropEntry>,
+    use_column: bool,
+    #[props(default = "Property")] name_column: &'static str,
+) -> Element {
     rsx! {
         table {
             class: "full-width fixed-layout",
@@ -251,7 +255,7 @@ pub fn SupportTable(entries: Vec<PropEntry>, use_column: bool) -> Element {
                     if use_column {
                         th { style: "color: #666;text-align: right;width: 60px", "% use" }
                     }
-                    th { style: "color: #666", class: "use-case-column", "Property" }
+                    th { style: "color: #666", class: "use-case-column", {name_column} }
                     th { style: "color: #666", "Status" }
                 }
             }
@@ -343,4 +347,55 @@ fn IssueLink(issue: String) -> Element {
             "{repo}#{num}"
         }
     )
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::render_component;
+
+    #[test]
+    fn event_status_renders_observers_and_separates_lifecycle_from_resources() {
+        let (html, _) = render_component(EventSupportPage, ());
+        let section = |heading| {
+            let (_, start) = html.split_once(&format!("<h3>{heading}</h3>")).unwrap();
+            start.split_once("</section>").unwrap().0
+        };
+
+        assert!(html.contains(">Event / API</th>"));
+        assert!(!html.contains(">Property</th>"));
+        assert!(section("Observer APIs").contains(">ResizeObserver</td>"));
+        let resources = section("Resource Loading");
+        for name in ["load", "error", "abort"] {
+            assert!(resources.contains(&format!(">{name}</td>")));
+        }
+        assert!(!resources.contains(">unload</td>"));
+
+        let lifecycle = section("Document / Page Lifecycle");
+        assert!(lifecycle.contains("Target: Window"));
+        for name in [
+            "DOMContentLoaded",
+            "load",
+            "unload",
+            "beforeunload",
+            "pageshow",
+            "pagehide",
+            "visibilitychange",
+            "readystatechange",
+        ] {
+            assert!(lifecycle.contains(&format!(">{name}</td>")));
+        }
+
+        let global = section("Window / Global");
+        assert!(global.contains(">resize</td>"));
+        assert!(!global.contains(">load</td>"));
+        assert!(!global.contains(">DOMContentLoaded</td>"));
+    }
+
+    #[test]
+    fn support_table_defaults_to_property_header() {
+        let (html, _) = render_component(CssSupportPage, ());
+        assert!(html.contains(">Property</th>"));
+        assert!(!html.contains(">Event / API</th>"));
+    }
 }
