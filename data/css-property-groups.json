@@ -298,7 +298,7 @@
           { "name": "translate", "status": "Yes", "properties": ["translate"] },
           { "name": "scale", "status": "Yes", "properties": ["scale"] },
           { "name": "rotate", "status": "Yes", "properties": ["rotate"] },
-          { "name": "transform-box", "status": "No", "properties": ["transform-box"] }
+          { "name": "transform-box", "status": "Yes", "properties": ["transform-box"] }
         ]
   },
   {
