@@ -133,7 +133,7 @@
     "name": "Form",
     "entries": [
       { "name": "submit", "status": "Yes" },
-      { "name": "reset", "status": "No" },
+      { "name": "reset", "status": "Yes" },
       { "name": "invalid", "status": "No" },
       { "name": "formdata", "status": "No" },
     ]
