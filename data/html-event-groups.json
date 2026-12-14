@@ -120,9 +120,9 @@
     "id": "clipboard",
     "name": "Clipboard",
     "entries": [
-      { "name": "cut", "status": "No" },
-      { "name": "copy", "status": "No" },
-      { "name": "paste", "status": "No" },
+      { "name": "cut", "status": "Yes" },
+      { "name": "copy", "status": "Yes" },
+      { "name": "paste", "status": "Yes" },
     ]
   },
   {
