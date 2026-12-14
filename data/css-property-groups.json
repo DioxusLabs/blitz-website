@@ -396,7 +396,6 @@
       { "name": "touch-action", "status": "Yes" },
       { "name": "caret-color", "status": "Yes" },
       { "name": "webkit-user-drag", "status": "No" },
-      { "name": "accent-color", "status": "No", "notes": "Checkboxes and radio buttons use the text color instead." },
       { "name": "webkit-tap-highlight-color", "status": "No", "properties": ["webkit-tap-highlight-color-0"] }
     ]
   },
@@ -428,6 +427,7 @@
     "id": "ua-hints",
     "name": "User Agent Hints",
     "entries": [
+      { "name": "accent-color", "status": "No", "notes": "Checkboxes and radio buttons use the text color instead." },
       { "name": "webkit-font-smoothing", "status": "No" },
       { "name": "appearance", "status": "No" },
       { "name": "will-change", "status": "No" },
