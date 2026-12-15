@@ -114,9 +114,9 @@
     "id": "composition",
     "name": "Composition",
     "entries": [
-      { "name": "compositionstart", "status": "No" },
-      { "name": "compositionend", "status": "No" },
-      { "name": "compositionupdate", "status": "No" },
+      { "name": "compositionstart", "status": "Yes" },
+      { "name": "compositionend", "status": "Yes" },
+      { "name": "compositionupdate", "status": "Yes" },
     ]
   },
   {
