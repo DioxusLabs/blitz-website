@@ -139,17 +139,6 @@
     ]
   },
   {
-    "id": "interactive-html",
-    "name": "Interactive HTML",
-    "entries": [
-      { "name": "toggle", "status": "No" },
-      { "name": "beforetoggle", "status": "No" },
-      { "name": "cancel", "status": "No" },
-      { "name": "close", "status": "No" },
-      { "name": "command", "status": "No" },
-    ]
-  },
-  {
     "id": "animation-transition",
     "name": "Animation & Transition",
     "entries": [
@@ -172,6 +161,24 @@
     ]
   },
   {
+    "id": "global",
+    "name": "Window / Global",
+    "entries": [
+      { "name": "resize", "status": "Yes" },
+    ]
+  },
+  {
+    "id": "interactive-html",
+    "name": "Interactive HTML",
+    "entries": [
+      { "name": "toggle", "status": "No" },
+      { "name": "beforetoggle", "status": "No" },
+      { "name": "cancel", "status": "No" },
+      { "name": "close", "status": "No" },
+      { "name": "command", "status": "No" },
+    ]
+  },
+  {
     "id": "document-page-lifecycle",
     "name": "Document / Page Lifecycle",
     "entries": [
@@ -183,13 +190,6 @@
       { "name": "pagehide", "status": "No" },
       { "name": "visibilitychange", "status": "No" },
       { "name": "readystatechange", "status": "No" },
-    ]
-  },
-  {
-    "id": "global",
-    "name": "Window / Global",
-    "entries": [
-      { "name": "resize", "status": "Yes" },
     ]
   }
 ]
