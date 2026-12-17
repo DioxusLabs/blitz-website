@@ -9,9 +9,9 @@
           { "value": "display:inline", "status": "Yes" },
           { "value": "display:block", "status": "Yes" },
           { "value": "display:inline-block", "status": "Yes" },
-          { "value": "display:grid", "status": "Yes", "notes": "Subgrid is not supported" },
           { "value": "display:table", "status": "Partial", "notes": "Table layout is emulated with CSS Grid.",  "issues": ["DioxusLabs/taffy#467"] },
           { "value": "display:flex", "status": "Yes" },
+          { "value": "display:grid", "status": "Yes", "notes": "Subgrid is not supported" },
           { "value": "display:grid-lanes", "status": "Yes" },
           { "value": "display:none", "status": "Yes" },
           { "value": "display:contents", "status": "Yes" }
