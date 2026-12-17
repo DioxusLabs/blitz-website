@@ -104,6 +104,8 @@
     "entries": [
       { "name": "<script>", "status": "No" },
       { "name": "<noscript>", "status": "Yes" },
+      { "name": "<template>", "status": "No" },
+      { "name": "<slot>", "status": "No" },
     ]
   },
   {
