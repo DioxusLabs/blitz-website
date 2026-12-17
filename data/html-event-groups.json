@@ -167,8 +167,8 @@
     "id": "loading",
     "name": "Resource Loading",
     "entries": [
-      { "name": "load", "status": "No" },
-      { "name": "error", "status": "No" },
+      { "name": "load", "status": "Yes" },
+      { "name": "error", "status": "Yes" },
     ]
   },
   {
