@@ -48,6 +48,7 @@
     "id": "form-controls",
     "name": "Form Controls",
     "entries": [
+      { "name": "<form>", "status": "Yes" },
       { "name": "Hidden input", "status": "Yes" },
       { "name": "Label", "status": "Yes" },
       {
