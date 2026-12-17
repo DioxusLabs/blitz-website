@@ -142,7 +142,7 @@
       {
         "name": "@font-face",
         "status": "Yes",
-        "notes": "Family name, weight, style, and width (stretch) overrides are supported. Descriptor ranges use only their lower endpoint. <code>unicode-range</code> and non-matching descriptors such as feature and variation settings, metrics overrides, and <code>size-adjust</code> are not applied yet.",
+        "notes": "Family name, weight, style, and width (stretch) overrides are supported, as is <code>unicode-range</code>. Weight, style, and width ranges use only their lower endpoint. Non-matching descriptors such as feature and variation settings, metrics overrides, and <code>size-adjust</code> are not applied yet.",
         "properties": ["src", "unicode-range"]
       },
       { "name": "font-display", "status": "No" },
