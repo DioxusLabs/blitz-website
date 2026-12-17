@@ -142,7 +142,7 @@
       {
         "name": "@font-face",
         "status": "Yes",
-        "notes": "It is not yet possible to override the family name or other matching criteria.",
+        "notes": "Family name, weight, style, and width (stretch) overrides are supported. Descriptor ranges use only their lower endpoint. <code>unicode-range</code> and non-matching descriptors such as feature and variation settings, metrics overrides, and <code>size-adjust</code> are not applied yet.",
         "properties": ["src", "unicode-range"]
       },
       { "name": "font-display", "status": "No" },
@@ -152,16 +152,16 @@
         "values": [
           { "value": "font-variant-ligatures", "status": "Yes" },
           { "value": "font-variant-numeric", "status": "Yes" },
-          { "value": "font-variant-caps", "status": "Yes" },
+          { "value": "font-variant-caps", "status": "Yes", "notes": "Uses native OpenType features only; no synthesized small caps." },
           { "value": "font-variant-east-asian", "status": "Yes" },
-          { "value": "font-variant-position", "status": "Yes" },
+          { "value": "font-variant-position", "status": "Yes", "notes": "Uses native OpenType features only; no synthesized subscripts or superscripts." },
           { "value": "font-variant-alternates", "status": "No" },
           { "value": "font-variant-emoji", "status": "No" }
         ]
       },
-      { "name": "font-feature-settings", "status": "Yes" },
+      { "name": "font-feature-settings", "status": "Yes", "notes": "A <code>font-variant-*</code> setting can incorrectly override an explicit feature setting for the same OpenType tag." },
       { "name": "font-variation-settings", "status": "Yes" },
-      { "name": "font-optical-sizing", "status": "No" },
+      { "name": "font-optical-sizing", "status": "Yes" },
       { "name": "font-size-adjust", "status": "No" },
       { "name": "font-kerning", "status": "No" },
       {
