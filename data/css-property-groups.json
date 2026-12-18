@@ -162,8 +162,8 @@
       { "name": "font-feature-settings", "status": "Yes", "notes": "A <code>font-variant-*</code> setting can incorrectly override an explicit feature setting for the same OpenType tag." },
       { "name": "font-variation-settings", "status": "Yes" },
       { "name": "font-optical-sizing", "status": "Yes" },
+      { "name": "font-kerning", "status": "Yes" },
       { "name": "font-size-adjust", "status": "No" },
-      { "name": "font-kerning", "status": "No" },
       {
         "name": "font-synthesis",
         "status": "No",
